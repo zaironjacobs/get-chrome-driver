@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "get-chrome-driver"
-version = "1.5.5"
+version = "1.5.6"
 description = "A tool to download and install ChromeDriver."
 readme = "README.md"
 keywords = ["chrome", "chromedriver", "download", "install", "web", "driver", "tool"]
@@ -46,7 +46,7 @@ test = [
 
 [project.urls]
 homepage = "https://github.com/zaironjacobs/get-chrome-driver"
-download = "https://github.com/zaironjacobs/get-chrome-driver/archive/v1.5.5.tar.gz"
+download = "https://github.com/zaironjacobs/get-chrome-driver/archive/v1.5.6.tar.gz"
 
 [project.scripts]
 get-chrome-driver = "get_chrome_driver.app:app"
