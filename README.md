@@ -10,30 +10,24 @@ A tool to download and install ChromeDriver. Automatically download a ChromeDriv
 Chrome version. Or you can choose to download the beta version (if one is currently available), the stable version or
 another specific version. You can use this tool as a package import or as a command-line application.
 
-## Install
+## 1. Install
 
-To install:
-
-```console
+```bash
 pip install get-chrome-driver
 ```
 
-To upgrade:
+## 2. How to use
 
-```console
-pip install get-chrome-driver --upgrade
-```
-
-## Usage
-
-#### Install and use ChromeDriver with Selenium
+### 2.1 Import package and use with Selenium
 
 ```Python
 import time
-from get_chrome_driver import GetChromeDriver
+
 from selenium import webdriver
 
-# Install the driver:
+from get_chrome_driver import GetChromeDriver
+
+# Install the driver
 # Downloads ChromeDriver for the installed Chrome version on the machine
 # Adds the downloaded ChromeDriver to path
 get_driver = GetChromeDriver()
@@ -46,7 +40,7 @@ time.sleep(3)
 driver.quit()
 ```
 
-#### For downloading only
+### 2.2 Import package and download driver
 
 ```Python
 from get_chrome_driver import GetChromeDriver
@@ -78,51 +72,29 @@ get_driver.download_stable_version(extract=True)
 get_driver.download_version('84.0.4147.30', extract=True)
 ```
 
-#### Command-line
+The downloaded driver can be found at: `<current directory>/<chromedriver>/<version>/<bin>/<chromedriver>`
 
-Print the stable version url of all platforms:
+*Note: Beta version related options and functions will only work if one is currently available.*
 
-```console
-get-chrome-driver --latest-urls
-```
-
-Print the stable version:
-
-```console
-get-chrome-driver --stable-version
-```
-
-Print the stable version url:
-
-```console
-get-chrome-driver --stable-url
-```
-
-Auto download ChromeDriver for the current installed Chrome version and extract the file:
-
-```console
-get-chrome-driver --auto-download --extract
-```
+### 2.3 Download driver with CLI
 
 Download the stable version and extract the file:
 
-```console
+```bash
 get-chrome-driver --download-stable --extract
 ```
 
 Download a specific version and extract the file:
 
-```console
+```bash
 get-chrome-driver --download-version 84.0.4147.30 --extract
 ```
 
-#### The downloaded driver can be found at:
-
-*`<current directory>/<chromedriver>/<version>/<bin>/<chromedriver>`*
+The downloaded driver can be found at: `<current directory>/<chromedriver>/<version>/<bin>/<chromedriver>`
 
 *Note: Beta version related options and functions will only work if one is currently available.*
 
-### Options
+## 3. CLI Options
 
 ```
 --help                      Show help.
